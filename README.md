@@ -1,20 +1,38 @@
-# Krysthel Espinoza
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=145&amp;color=0:241231,100:714682&amp;section=header" width="100%" alt="">
+</p>
 
-**Diseño UI/UX · Prototipado · Desarrollo frontend**
+<h1 align="center">Krysthel Espinoza</h1>
+<p align="center"><strong>Diseño UI/UX · Prototipado · Desarrollo frontend</strong></p>
 
-Diseño interfaces web y las llevo del prototipo al código con Angular y React. Me enfoco en los pasos que una persona necesita completar, como guardar un producto, finalizar una compra o publicar un alojamiento.
+## Sobre mí
+
+Diseño interfaces web y las llevo del prototipo al código con React y Angular. Me gusta resolver cómo se organiza una pantalla y cómo se conectan sus pasos, desde explorar un catálogo hasta finalizar una compra. También he integrado interfaces con APIs y bases de datos.
+
+## Tecnologías y herramientas
+
+| Área | Tecnologías |
+| :--- | :--- |
+| **Diseño y frontend** | ![Figma, React, Angular, TypeScript, Tailwind CSS y Vite](https://skillicons.dev/icons?i=figma,react,angular,ts,tailwind,vite&theme=dark) |
+| **Backend y datos** | ![Python, FastAPI, Supabase, PostgreSQL y MySQL](https://skillicons.dev/icons?i=py,fastapi,supabase,postgres,mysql&theme=dark) |
+| **Cloud y DevOps** | ![AWS, Terraform, Docker, Git y GitHub Actions](https://skillicons.dev/icons?i=aws,terraform,docker,git,githubactions&theme=dark) |
 
 ## Proyectos destacados
 
 ### BOOKLY · Librería digital full stack
 
-BOOKLY es mi proyecto más reciente. La aplicación conecta un catálogo de libros, un carrito y un flujo de compra con una API REST. Su arquitectura de tres capas integra una interfaz en React, un backend en FastAPI y servicios de Supabase para la base de datos, la autenticación y el almacenamiento.
+Mi proyecto más reciente reúne un catálogo de libros, un carrito y un flujo de compra. La interfaz de React y TypeScript consume una API REST de FastAPI, con Supabase para la autenticación, la base de datos PostgreSQL y el almacenamiento.
 
-**Tecnologías del proyecto** · React, TypeScript, Vite, FastAPI, Supabase y PostgreSQL
+<details>
+<summary>Arquitectura, automatización y pruebas</summary>
 
-**Arquitectura cloud y DevOps** · Infraestructura para AWS definida con Terraform, contenedores Docker, CI/CD con GitHub Actions y pruebas de carga con k6.
+- **Infraestructura cloud** · Recursos para AWS definidos con Terraform.
+- **Entorno y automatización** · Contenedores Docker y flujos de CI/CD con GitHub Actions.
+- **Rendimiento** · Escenarios de carga con k6.
 
-[Ver repositorio](https://github.com/Krysthel1/bookly-cloud) · [Ver arquitectura](https://github.com/Krysthel1/bookly-cloud/blob/main/docs/architecture/cloud-architecture.md)
+</details>
+
+[Ver código de BOOKLY](https://github.com/Krysthel1/bookly-cloud) · [Ver arquitectura](https://github.com/Krysthel1/bookly-cloud/blob/main/docs/architecture/cloud-architecture.md)
 
 ### ALTOQ · Marketplace para emprendedores
 
@@ -35,9 +53,3 @@ Participé en el rediseño de la interfaz y en la implementación de vistas para
 **Tecnologías del proyecto** · HTML, CSS, Java, Spring Boot MVC y MySQL
 
 [Ver mi rama de trabajo en GitHub](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
-
-## Cómo trabajo
-
-- **Diseño y prototipado** · Organizo la información de cada pantalla y defino los pasos que conectan una vista con la siguiente.
-- **Desarrollo frontend** · Implemento componentes, formularios y navegación con Angular, React, TypeScript, JavaScript, HTML y CSS.
-- **Integración con backend** · He trabajado en proyectos con FastAPI, Spring Boot y MySQL para conectar interfaces con la lógica y los datos de la aplicación.
