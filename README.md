@@ -2,9 +2,19 @@
 
 **Diseño UI/UX · Prototipado · Desarrollo frontend**
 
-Diseño interfaces web y las llevo del prototipo al código con Angular. Me enfoco en los pasos que una persona necesita completar, como guardar un producto, finalizar una compra o publicar un alojamiento.
+Diseño interfaces web y las llevo del prototipo al código con Angular y React. Me enfoco en los pasos que una persona necesita completar, como guardar un producto, finalizar una compra o publicar un alojamiento.
 
 ## Proyectos destacados
+
+### BOOKLY · Librería digital full stack
+
+BOOKLY es mi proyecto más reciente. La aplicación conecta un catálogo de libros, un carrito y un flujo de compra con una API REST. Su arquitectura de tres capas integra una interfaz en React, un backend en FastAPI y servicios de Supabase para la base de datos, la autenticación y el almacenamiento.
+
+**Tecnologías del proyecto** · React, TypeScript, Vite, FastAPI, Supabase y PostgreSQL
+
+**Arquitectura cloud y DevOps** · Infraestructura para AWS definida con Terraform, contenedores Docker, CI/CD con GitHub Actions y pruebas de carga con k6.
+
+[Ver repositorio](https://github.com/Krysthel1/bookly-cloud) · [Ver arquitectura](https://github.com/Krysthel1/bookly-cloud/blob/main/docs/architecture/cloud-architecture.md)
 
 ### ALTOQ · Marketplace para emprendedores
 
@@ -29,5 +39,5 @@ Participé en el rediseño de la interfaz y en la implementación de vistas para
 ## Cómo trabajo
 
 - **Diseño y prototipado** · Organizo la información de cada pantalla y defino los pasos que conectan una vista con la siguiente.
-- **Desarrollo frontend** · Implemento componentes, formularios y navegación con Angular, TypeScript, JavaScript, HTML y CSS.
+- **Desarrollo frontend** · Implemento componentes, formularios y navegación con Angular, React, TypeScript, JavaScript, HTML y CSS.
 - **Integración con backend** · He trabajado en proyectos con FastAPI, Spring Boot y MySQL para conectar interfaces con la lógica y los datos de la aplicación.
