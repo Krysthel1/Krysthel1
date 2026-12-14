@@ -21,26 +21,19 @@ El repositorio incluye infraestructura para AWS definida con Terraform, entornos
 
 ## Otros proyectos
 
-### ALTOQ · Marketplace para emprendedores
-**Experiencia de compra** · Implementé favoritos y trabajé en el recorrido desde el detalle del producto hasta la confirmación del pedido.
+<p>
+  <img src="assets/projects/altoq.svg" width="420" alt="ALTOQ · MARKETPLACE. Favoritos y experiencia de compra, del detalle del producto al pedido.">
+  <a href="https://github.com/ElvisRP22/edustay-frontend"><img src="assets/projects/edustay.svg" width="420" alt="Edustay · ALOJAMIENTO UNIVERSITARIO. Página de inicio y acceso directo al registro para publicar alojamiento."></a>
+</p>
 
-### Edustay · Alojamiento universitario
-**Frontend en Angular** · Desarrollé la página de inicio y conecté el botón **Publicar alojamiento** con el registro.  
-[Ver frontend ↗](https://github.com/ElvisRP22/edustay-frontend)
+<p>
+  <a href="https://github.com/ElvisRP22/web-aviasac"><img src="assets/projects/aviasac.svg" width="420" alt="Web Aviasac · SERVICIOS AGRÍCOLAS. Colaboración en el sitio de promoción y gestión de servicios de fumigación."></a>
+  <a href="https://github.com/ElvisRP22/restaurante-laravel"><img src="assets/projects/restaurante.svg" width="420" alt="Restaurante Laravel · GESTIÓN DE PEDIDOS. Colaboración en el flujo de pedidos entre la carta, cocina y comprobantes."></a>
+</p>
 
-### Web Aviasac · Servicios agrícolas
-**Sitio web** · Colaboré en la plataforma para promocionar y gestionar los servicios de fumigación de Agrícola S.A.C.  
-[Ver proyecto ↗](https://github.com/ElvisRP22/web-aviasac)
-
-### Restaurante Laravel · Gestión de pedidos
-**Flujo de atención** · Participé en el sistema que conecta la carta, la recepción de pedidos en cocina y la emisión de comprobantes.  
-[Ver proyecto ↗](https://github.com/ElvisRP22/restaurante-laravel)
-
-### inDrive IHM · Aplicación de viajes
-**Interfaces y backend** · Trabajé en las vistas para pasajeros y conductores y en su integración con Spring Boot MVC.  
-[Ver mi rama ↗](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
-
----
+<p>
+  <a href="https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel"><img src="assets/projects/indrive.svg" width="420" alt="inDrive IHM · APLICACIÓN DE VIAJES. Vistas para pasajeros y conductores integradas con Spring Boot MVC."></a>
+</p>
 
 <details>
 <summary>Tecnologías que uso</summary>
