@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-labelledby="title">
+<title id="title">Krysthel Espinoza · Diseño UI/UX y desarrollo frontend</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1a1127"/><stop offset="1" stop-color="#35203b"/></linearGradient>
+  <linearGradient id="orb" x2="1" y2="1"><stop stop-color="#f6bc9d"/><stop offset="1" stop-color="#a77bce"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#f3d6ee" stroke-opacity=".08"/></pattern>
+  <clipPath id="frame"><rect width="880" height="272" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="880" height="272" fill="url(#bg)"/><rect x="528" width="352" height="272" fill="url(#grid)"/>
+  <g transform="translate(718 136) rotate(-24)" fill="none" stroke="#e5b9d8">
+    <ellipse rx="151" ry="57" opacity=".5"/><ellipse rx="131" ry="87" opacity=".35"/><ellipse rx="105" ry="112" opacity=".35"/>
+    <circle r="67" fill="url(#orb)" stroke="none"/><path d="M-63 24Q0-8 63-24M-59 32Q0 0 59-32" opacity=".55" stroke="#412649"/>
+    <circle cx="-128" cy="31" r="5" fill="#f6bc9d"/><circle cx="102" cy="-44" r="4" fill="#dcb7f5"/>
+  </g>
+  <path d="M602 48v18m-9-9h18M815 213v20m-10-10h20" stroke="#f6bc9d" stroke-width="2"/>
+  <path d="M54 72h66" stroke="#f6bc9d" stroke-width="3" stroke-linecap="round"/>
+  <text x="52" y="139" font-family="Georgia,serif" font-size="54" fill="#fff4f0">Krysthel Espinoza</text>
+  <text x="54" y="184" font-family="Arial,sans-serif" font-size="22" fill="#ead8f1">Diseño UI/UX · Desarrollo frontend</text>
+  <text x="54" y="219" font-family="Arial,sans-serif" font-size="16" fill="#f6bc9d">Prototipado, interfaces web e integración con APIs</text>
+</g></svg>
