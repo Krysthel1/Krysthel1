@@ -21,20 +21,26 @@ El repositorio incluye infraestructura para AWS definida con Terraform, entornos
 
 ## Otros proyectos
 
-**ALTOQ · Marketplace para emprendedores**  
-Implementé favoritos y trabajé en el recorrido desde el detalle del producto hasta la confirmación del pedido.
+### ALTOQ · Marketplace para emprendedores
+**Experiencia de compra** · Implementé favoritos y trabajé en el recorrido desde el detalle del producto hasta la confirmación del pedido.
 
-**[Edustay · Plataforma de alojamiento](https://github.com/ElvisRP22/edustay-frontend)**  
-Desarrollé la página de inicio y conecté el botón **Publicar alojamiento** con el registro.
+### Edustay · Alojamiento universitario
+**Frontend en Angular** · Desarrollé la página de inicio y conecté el botón **Publicar alojamiento** con el registro.  
+[Ver frontend ↗](https://github.com/ElvisRP22/edustay-frontend)
 
-**[Web Aviasac · Servicios agrícolas](https://github.com/ElvisRP22/web-aviasac)**  
-Colaboré en el sitio web para promocionar y gestionar los servicios de fumigación de Agrícola S.A.C.
+### Web Aviasac · Servicios agrícolas
+**Sitio web** · Colaboré en la plataforma para promocionar y gestionar los servicios de fumigación de Agrícola S.A.C.  
+[Ver proyecto ↗](https://github.com/ElvisRP22/web-aviasac)
 
-**[Restaurante Laravel · Sistema de pedidos](https://github.com/ElvisRP22/restaurante-laravel)**  
-Participé en el desarrollo del sistema de pedidos, que conecta la carta con la recepción de pedidos en cocina y la emisión de comprobantes.
+### Restaurante Laravel · Gestión de pedidos
+**Flujo de atención** · Participé en el sistema que conecta la carta, la recepción de pedidos en cocina y la emisión de comprobantes.  
+[Ver proyecto ↗](https://github.com/ElvisRP22/restaurante-laravel)
 
-**inDrive IHM · Aplicación de viajes**  
-Trabajé en las vistas para pasajeros y conductores y en su integración con Spring Boot MVC. [Ver mi rama](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
+### inDrive IHM · Aplicación de viajes
+**Interfaces y backend** · Trabajé en las vistas para pasajeros y conductores y en su integración con Spring Boot MVC.  
+[Ver mi rama ↗](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
+
+---
 
 <details>
 <summary>Tecnologías que uso</summary>
