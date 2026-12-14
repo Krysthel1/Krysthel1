@@ -24,8 +24,14 @@ El repositorio incluye infraestructura para AWS definida con Terraform, entornos
 **ALTOQ · Marketplace para emprendedores**  
 Implementé favoritos y trabajé en el recorrido desde el detalle del producto hasta la confirmación del pedido.
 
-**Edustay · Plataforma de alojamiento**  
+**[Edustay · Plataforma de alojamiento](https://github.com/ElvisRP22/edustay-frontend)**  
 Desarrollé la página de inicio y conecté el botón **Publicar alojamiento** con el registro.
+
+**[Web Aviasac · Servicios agrícolas](https://github.com/ElvisRP22/web-aviasac)**  
+Colaboré en el sitio web para promocionar y gestionar los servicios de fumigación de Agrícola S.A.C.
+
+**[Restaurante Laravel · Sistema de pedidos](https://github.com/ElvisRP22/restaurante-laravel)**  
+Participé en el desarrollo del sistema de pedidos, que conecta la carta con la recepción de pedidos en cocina y la emisión de comprobantes.
 
 **inDrive IHM · Aplicación de viajes**  
 Trabajé en las vistas para pasajeros y conductores y en su integración con Spring Boot MVC. [Ver mi rama](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
