@@ -21,19 +21,48 @@ El repositorio incluye infraestructura para AWS definida con Terraform, entornos
 
 ## Otros proyectos
 
-<p>
-  <img src="assets/projects/altoq.svg" width="420" alt="ALTOQ · MARKETPLACE. Favoritos y experiencia de compra, del detalle del producto al pedido.">
-  <a href="https://github.com/ElvisRP22/edustay-frontend"><img src="assets/projects/edustay.svg" width="420" alt="Edustay · ALOJAMIENTO UNIVERSITARIO. Página de inicio y acceso directo al registro para publicar alojamiento."></a>
-</p>
+<details>
+<summary><strong>ALTOQ</strong> · Marketplace para emprendedores</summary>
 
-<p>
-  <a href="https://github.com/ElvisRP22/web-aviasac"><img src="assets/projects/aviasac.svg" width="420" alt="Web Aviasac · SERVICIOS AGRÍCOLAS. Colaboración en el sitio de promoción y gestión de servicios de fumigación."></a>
-  <a href="https://github.com/ElvisRP22/restaurante-laravel"><img src="assets/projects/restaurante.svg" width="420" alt="Restaurante Laravel · GESTIÓN DE PEDIDOS. Colaboración en el flujo de pedidos entre la carta, cocina y comprobantes."></a>
-</p>
+Implementé favoritos y trabajé en el recorrido desde el detalle del producto hasta la confirmación del pedido.
 
-<p>
-  <a href="https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel"><img src="assets/projects/indrive.svg" width="420" alt="inDrive IHM · APLICACIÓN DE VIAJES. Vistas para pasajeros y conductores integradas con Spring Boot MVC."></a>
-</p>
+</details>
+
+<details>
+<summary><strong>Edustay</strong> · Alojamiento universitario</summary>
+
+Desarrollé la página de inicio en Angular y conecté el botón **Publicar alojamiento** con el formulario de registro.
+
+[Ver repositorio ↗](https://github.com/ElvisRP22/edustay-frontend)
+
+</details>
+
+<details>
+<summary><strong>Web Aviasac</strong> · Servicios agrícolas</summary>
+
+Colaboré en el sitio que promociona y permite gestionar los servicios de fumigación.
+
+[Ver repositorio ↗](https://github.com/ElvisRP22/web-aviasac)
+
+</details>
+
+<details>
+<summary><strong>Restaurante Laravel</strong> · Gestión de pedidos</summary>
+
+Participé en el sistema que conecta la carta, la recepción de pedidos en cocina y la emisión de comprobantes.
+
+[Ver repositorio ↗](https://github.com/ElvisRP22/restaurante-laravel)
+
+</details>
+
+<details>
+<summary><strong>inDrive IHM</strong> · Aplicación de viajes</summary>
+
+Trabajé en las vistas para pasajeros y conductores y en su integración con Spring Boot MVC.
+
+[Ver mi rama ↗](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
+
+</details>
 
 <details>
 <summary>Tecnologías que uso</summary>
