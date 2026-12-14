@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 172" width="420" height="172" role="img" aria-label="Edustay. Página de inicio y acceso directo al registro para publicar alojamiento.">
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#211528"/><stop offset="1" stop-color="#35203b"/></linearGradient><clipPath id="clip"><rect width="420" height="172" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect x=".5" y=".5" width="419" height="171" rx="17.5" fill="url(#bg)" stroke="#835e84"/>
+<g fill="none" stroke="#eeafd3" stroke-opacity=".25"><circle cx="397" cy="20" r="52"/><circle cx="397" cy="20" r="38"/><circle cx="397" cy="20" r="24"/></g>
+<path d="M24 25h18" stroke="#eeafd3" stroke-width="2" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif"><text x="51" y="30" fill="#eeafd3" font-size="13" font-weight="bold" letter-spacing="1">ALOJAMIENTO UNIVERSITARIO</text>
+<text x="24" y="70" fill="#fff3ef" font-family="Georgia,serif" font-size="32">Edustay</text>
+<text x="24" y="103" fill="#eee0f0" font-size="17">Página de inicio y acceso directo<tspan x="24" dy="23">al registro para publicar alojamiento.</tspan></text>
+<text x="24" y="151" fill="#eeafd3" font-size="14" font-weight="bold">Ver repositorio ↗</text></g></g></svg>
