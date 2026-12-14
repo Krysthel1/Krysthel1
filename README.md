@@ -1,55 +1,32 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=145&amp;color=0:241231,100:714682&amp;section=header" width="100%" alt="">
-</p>
+<p align="center"><img src="assets/profile-banner.svg" width="880" alt="Krysthel Espinoza · Diseño UI/UX y desarrollo frontend"></p>
 
-<h1 align="center">Krysthel Espinoza</h1>
-<p align="center"><strong>Diseño UI/UX · Prototipado · Desarrollo frontend</strong></p>
+Diseño interfaces web y las llevo del prototipo al código. Trabajo con **React y Angular** y disfruto diseñar recorridos completos, como encontrar un libro, agregarlo al carrito y finalizar la compra.
 
-## Sobre mí
+## Proyecto destacado
 
-Diseño interfaces web y las llevo del prototipo al código con React y Angular. Me gusta resolver cómo se organiza una pantalla y cómo se conectan sus pasos, desde explorar un catálogo hasta finalizar una compra. También he integrado interfaces con APIs y bases de datos.
+### BOOKLY · Librería digital
 
-## Tecnologías y herramientas
+Una tienda web para explorar el catálogo, armar un carrito y realizar pedidos. La aplicación reúne un frontend en React, una API REST en FastAPI y servicios de Supabase para datos, autenticación y almacenamiento.
 
-| Área | Tecnologías |
-| :--- | :--- |
-| **Diseño y frontend** | ![Figma, React, Angular, TypeScript, Tailwind CSS y Vite](https://skillicons.dev/icons?i=figma,react,angular,ts,tailwind,vite&theme=dark) |
-| **Backend y datos** | ![Python, FastAPI, Supabase, PostgreSQL y MySQL](https://skillicons.dev/icons?i=py,fastapi,supabase,postgres,mysql&theme=dark) |
-| **Cloud y DevOps** | ![AWS, Terraform, Docker, Git y GitHub Actions](https://skillicons.dev/icons?i=aws,terraform,docker,git,githubactions&theme=dark) |
+**[Explorar la aplicación ↗](https://bookly-cloud.vercel.app/)** · [Ver código](https://github.com/Krysthel1/bookly-cloud) · [Consultar arquitectura](https://github.com/Krysthel1/bookly-cloud/blob/main/docs/architecture/cloud-architecture.md)
 
-## Proyectos destacados
-
-### BOOKLY · Librería digital full stack
-
-Mi proyecto más reciente reúne un catálogo de libros, un carrito y un flujo de compra. La interfaz de React y TypeScript consume una API REST de FastAPI, con Supabase para la autenticación, la base de datos PostgreSQL y el almacenamiento.
+<img src="assets/bookly-architecture.svg" width="880" alt="Arquitectura de BOOKLY. React en Vercel se comunica con FastAPI en Render, que se integra con Supabase.">
 
 <details>
-<summary>Arquitectura, automatización y pruebas</summary>
+<summary>Infraestructura y pruebas</summary>
 
-- **Infraestructura cloud** · Recursos para AWS definidos con Terraform.
-- **Entorno y automatización** · Contenedores Docker y flujos de CI/CD con GitHub Actions.
-- **Rendimiento** · Escenarios de carga con k6.
+El repositorio incluye infraestructura para AWS definida con Terraform, entornos con Docker, flujos de CI/CD con GitHub Actions y escenarios de carga con k6.
 
 </details>
 
-[Ver código de BOOKLY](https://github.com/Krysthel1/bookly-cloud) · [Ver arquitectura](https://github.com/Krysthel1/bookly-cloud/blob/main/docs/architecture/cloud-architecture.md)
+## Proyectos seleccionados
 
-### ALTOQ · Marketplace para emprendedores
+| Proyecto | Mi trabajo | Stack |
+| --- | --- | --- |
+| **ALTOQ** · Marketplace | Diseñé e implementé partes de la experiencia de compra, como favoritos, detalle de producto, carrito y confirmación de pedido. También ajusté la navegación para acceder al área de vendedor. | Angular · FastAPI · MySQL |
+| **Edustay** · Alojamiento | Desarrollé la página de inicio y conecté la acción **Publicar alojamiento** con el formulario de registro. | Angular · TypeScript |
+| **[inDrive IHM](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)** · Viajes | Trabajé en las vistas de pasajeros y conductores y en los controladores que las conectan con la lógica de la aplicación. | Java · Spring Boot MVC · MySQL |
 
-Trabajé en la experiencia de compra, desde la página de inicio hasta el checkout. Desarrollé tarjetas de producto con la opción de guardar en favoritos y trabajé en las pantallas de detalle, carrito y confirmación del pedido. También ajusté la navegación para que una persona que registra su tienda pueda acceder al área de vendedor desde el menú.
+## Tecnologías
 
-**Tecnologías del proyecto** · Angular, TypeScript, FastAPI y MySQL
-
-### Edustay · Plataforma de alojamiento
-
-Desarrollé la página de inicio en Angular e integré el botón **Publicar alojamiento** con el formulario de registro. Así, quien llega a la página con la intención de publicar tiene un acceso directo al primer paso.
-
-**Tecnologías del proyecto** · Angular, TypeScript, HTML y CSS
-
-### inDrive IHM · Rediseño de una aplicación de viajes
-
-Participé en el rediseño de la interfaz y en la implementación de vistas para pasajeros y conductores. También trabajé con controladores en Spring Boot MVC para conectar las vistas con la lógica de la aplicación.
-
-**Tecnologías del proyecto** · HTML, CSS, Java, Spring Boot MVC y MySQL
-
-[Ver mi rama de trabajo en GitHub](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
+![Figma, React, Angular, TypeScript, Tailwind CSS, FastAPI, Supabase, PostgreSQL, Docker y GitHub Actions](https://skillicons.dev/icons?i=figma,react,angular,ts,tailwind,fastapi,supabase,postgres,docker,githubactions&perline=5&theme=dark)
