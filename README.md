@@ -19,14 +19,22 @@ El repositorio incluye infraestructura para AWS definida con Terraform, entornos
 
 </details>
 
-## Proyectos seleccionados
+## Otros proyectos
 
-| Proyecto | Mi trabajo | Stack |
-| --- | --- | --- |
-| **ALTOQ** · Marketplace | Diseñé e implementé partes de la experiencia de compra, como favoritos, detalle de producto, carrito y confirmación de pedido. También ajusté la navegación para acceder al área de vendedor. | Angular · FastAPI · MySQL |
-| **Edustay** · Alojamiento | Desarrollé la página de inicio y conecté la acción **Publicar alojamiento** con el formulario de registro. | Angular · TypeScript |
-| **[inDrive IHM](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)** · Viajes | Trabajé en las vistas de pasajeros y conductores y en los controladores que las conectan con la lógica de la aplicación. | Java · Spring Boot MVC · MySQL |
+**ALTOQ · Marketplace para emprendedores**  
+Implementé favoritos y trabajé en el recorrido desde el detalle del producto hasta la confirmación del pedido.
 
-## Tecnologías
+**Edustay · Plataforma de alojamiento**  
+Desarrollé la página de inicio y conecté el botón **Publicar alojamiento** con el registro.
 
-![Figma, React, Angular, TypeScript, Tailwind CSS, FastAPI, Supabase, PostgreSQL, Docker y GitHub Actions](https://skillicons.dev/icons?i=figma,react,angular,ts,tailwind,fastapi,supabase,postgres,docker,githubactions&perline=5&theme=dark)
+**inDrive IHM · Aplicación de viajes**  
+Trabajé en las vistas para pasajeros y conductores y en su integración con Spring Boot MVC. [Ver mi rama](https://github.com/Krysthel1/indrive_IHM/tree/A-Krysthel)
+
+<details>
+<summary>Tecnologías que uso</summary>
+
+- **Diseño y frontend** · Figma, React, Angular, TypeScript y Tailwind CSS.
+- **Backend y datos** · FastAPI, Spring Boot, Supabase, PostgreSQL y MySQL.
+- **Cloud y automatización** · Docker, Terraform y GitHub Actions.
+
+</details>
