@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-labelledby="t">
+<title id="t">BOOKLY · React en Vercel, FastAPI en Render y PostgreSQL, Auth y Storage en Supabase</title>
+<rect width="880" height="190" rx="20" fill="#21152c"/>
+<text x="28" y="37" fill="#f7c1a8" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Arquitectura de BOOKLY</text>
+<g font-family="Arial,sans-serif">
+<rect x="28" y="61" width="258" height="98" rx="12" fill="#392648" stroke="#75568b"/><text x="45" y="101" fill="#fff4f0" font-size="21" font-weight="bold">Frontend</text><text x="45" y="132" fill="#e6cfee" font-size="17">React · Vercel</text>
+<rect x="311" y="61" width="258" height="98" rx="12" fill="#392648" stroke="#75568b"/><text x="328" y="101" fill="#fff4f0" font-size="21" font-weight="bold">API REST</text><text x="328" y="132" fill="#e6cfee" font-size="17">FastAPI · Render</text>
+<rect x="594" y="61" width="258" height="98" rx="12" fill="#392648" stroke="#75568b"/><text x="611" y="101" fill="#fff4f0" font-size="21" font-weight="bold">Datos y autenticación</text><text x="611" y="132" fill="#e6cfee" font-size="17">PostgreSQL · Supabase</text>
+</g>
+<path d="M289 110h17m-6-6 6 6-6 6M572 110h17m-6-6 6 6-6 6" fill="none" stroke="#f7c1a8" stroke-width="2"/>
+</svg>
